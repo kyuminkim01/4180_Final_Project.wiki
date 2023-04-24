@@ -12,7 +12,7 @@ Demonstration (5min): (demo video link goes here!)
 
 ***
 Table of Content
-1. Project Overview [[my internal link|Project Overview]]
+1. Project Overview
 2. Parts List
 3. Schematic and Connection
 4. Software Source Code
