@@ -21,7 +21,7 @@ Table of Content
 
 ***
 
-Project Overview
+1. Project Overview
 
 This is a picture of our robot
 ![Robot](https://user-images.githubusercontent.com/113227334/234109507-9f8b1897-de77-4165-ad78-6fca4d7d8666.jpg)
