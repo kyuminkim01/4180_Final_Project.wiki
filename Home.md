@@ -75,6 +75,7 @@ This is a instruction table for connecting Mbed, Bluetooth, Hbridge, motors, cla
 |               |               |        p24    |               |               |               |               | In +              |               |
 |               |               |               |               |               |               |               |   OUT+            | speaker +     |
 |               |               |               |               |               |               |               |   OUT-            | speaker -     |
+table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class D amp and speaker
 
 
 
@@ -91,6 +92,7 @@ This is a table for the connection of mbed, sonar sensor, RGB led and uLCD
 |               |      p9       |               |               |     Tx        |   
 |               |      p10      |               |               |     Rx        |   
 |               |      p8       |               |               |     Res       |  
+table 2. Circuitry for the connection of Mbed, sonar sensor, RGB Led, and uLCD
 
 
 
