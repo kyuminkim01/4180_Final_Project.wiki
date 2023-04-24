@@ -33,6 +33,21 @@ Table of Content
 This is a picture of our robot
 ![Robot](https://user-images.githubusercontent.com/113227334/234109507-9f8b1897-de77-4165-ad78-6fca4d7d8666.jpg)
 
+This is the robot block diagram.
+![block diagram](https://user-images.githubusercontent.com/122822330/234113114-e671c4bf-98e9-4767-a168-f0c624a5a74d.png)
 
+
+***
+
+### 2. Parts List
+
+* mbed LPC1768, https://www.sparkfun.com/products/9564
+* Distance Sensor - HC-SR04, https://www.sparkfun.com/products/15569
+* Serial Miniature LCD Module, https://www.sparkfun.com/products/11377
+* Audio Amp - TPA2005D1, https://www.sparkfun.com/products/11044
+* Speaker - PCB Mount, https://www.sparkfun.com/products/11089
+* LED - RGB, https://www.sparkfun.com/products/105
+* Bluetooth Low Energy, https://www.adafruit.com/product/2479#description
+* 
 
 
