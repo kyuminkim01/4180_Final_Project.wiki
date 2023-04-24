@@ -51,6 +51,10 @@ This is a schematic of our project
 ![unnamed](https://user-images.githubusercontent.com/113227334/234116802-96ebb0b3-f97a-4aeb-9828-0cb5992712ca.png)
 
 
+&nbsp;
+&nbsp;
+
+
 
 | Battery 2     |     Battery 1 | Mbed          |     Bluetooth |    HBridge    |    Motor1     |   Motor2      | Class D Amp       |  Speaker      | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |-------------  |-------------  |-------------      |-------------  |
@@ -77,6 +81,9 @@ This is a schematic of our project
 
 table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class D amp and speaker
 
+&nbsp;
+&nbsp;
+
 
 
 
@@ -94,6 +101,14 @@ table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class
 |               |      p8       |               |               |     Res       | 
  
 table 2. Circuitry for the connection of Mbed, sonar sensor, RGB Led, and uLCD
+
+
+
+
+
+***
+
+###Source Code
 
 
 
