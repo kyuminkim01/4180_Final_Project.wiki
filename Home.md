@@ -51,7 +51,9 @@ This is a schematic of our project
 ![unnamed](https://user-images.githubusercontent.com/113227334/234116802-96ebb0b3-f97a-4aeb-9828-0cb5992712ca.png)
 
 
-| Battery 1     |     Battery 2 | Mbed          |     Bluetooth |    HBridge    |    Motor1     |   Motor2      | Class D Amp       | Class D Amp   | 
+
+This is a instruction table for connecting Mbed, Bluetooth, Hbridge, motors, class d amp and speaker
+| Battery 2     |     Battery 1 | Mbed          |     Bluetooth |    HBridge    |    Motor1     |   Motor2      | Class D Amp       |  Speaker      | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |-------------  |-------------  |-------------      |-------------  |
 |               | +             | VIN           |VIN (3.3-16V)  |               |               |               |       Power+      |               |
 |               |               | VOUT          |               |     VCC,STBY  |               |               |                   |               |
@@ -73,6 +75,24 @@ This is a schematic of our project
 |               |               |        p24    |               |               |               |               | In +              |               |
 |               |               |               |               |               |               |               |   OUT+            | speaker +     |
 |               |               |               |               |               |               |               |   OUT-            | speaker -     |
+
+
+
+This is a table for the connection of mbed, sonar sensor, RGB led and uLCD
+|     Battery 1 | Mbed          |  Sonar Sensor |    RGB Led    |    uLCD       |   
+| ------------- | ------------- | ------------- | ------------- |-------------  |
+| +             | VIN           |      VCC      |               |      +5V      | 
+|  GND          |   GND         |      GND      |      GND      |      GND      |  
+|               |     p30       |    Ecco       |               |               | 
+|               |      p29      |   Trig        |               |               |
+|               |      p26      |               |     Red       |               |   
+|               |      p25      |               |     Green     |               |  
+|               |      p21      |               |     Blue      |               |   
+|               |      p9       |               |               |     Tx        |   
+|               |      p10      |               |               |     Rx        |   
+|               |      p8       |               |               |     Res       |  
+
+
 
 
 
