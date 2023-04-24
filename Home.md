@@ -115,5 +115,3 @@ table 2. Circuitry for the connection of Mbed, sonar sensor, RGB Led, and uLCD
 
 
 
-
-
