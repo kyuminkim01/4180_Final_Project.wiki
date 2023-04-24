@@ -44,6 +44,8 @@ This is the robot block diagram.
 * Motor Driver - Dual TB6612FNG, https://www.sparkfun.com/products/14450
 * Shadow Chassis, https://www.sparkfun.com/products/13301
 
+***
+
 
 ### Schematic and Circuitry
 
