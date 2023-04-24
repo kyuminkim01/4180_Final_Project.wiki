@@ -26,6 +26,9 @@ Project Overview
 This is a picture of our robot
 ![Robot](https://user-images.githubusercontent.com/113227334/234109507-9f8b1897-de77-4165-ad78-6fca4d7d8666.jpg)
 
+This is the block diagram for the device.
+![block diagram](https://user-images.githubusercontent.com/122822330/234111730-9a83092d-ffb2-4593-915f-d6fc20c5dca6.png)
+
 
 
 
