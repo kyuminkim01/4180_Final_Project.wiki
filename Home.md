@@ -48,6 +48,8 @@ This is the robot block diagram.
 * Speaker - PCB Mount, https://www.sparkfun.com/products/11089
 * LED - RGB, https://www.sparkfun.com/products/105
 * Bluetooth Low Energy, https://www.adafruit.com/product/2479#description
-* 
+* Hobby Gearmotor, https://www.sparkfun.com/products/13302
+* Motor Driver - Dual TB6612FNG, https://www.sparkfun.com/products/14450
+* Shadow Chassis, https://www.sparkfun.com/products/13301
 
 
