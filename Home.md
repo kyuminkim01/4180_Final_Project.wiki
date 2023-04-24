@@ -45,3 +45,10 @@ This is the robot block diagram.
 * Shadow Chassis, https://www.sparkfun.com/products/13301
 
 
+### Schematic and Circuitry
+
+This is a schematic of our project
+![unnamed](https://user-images.githubusercontent.com/113227334/234116802-96ebb0b3-f97a-4aeb-9828-0cb5992712ca.png)
+
+
+
