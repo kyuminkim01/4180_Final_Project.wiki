@@ -39,7 +39,7 @@ This is the robot block diagram.
 
 ***
 
-### 2. Parts List
+### Parts List
 
 * mbed LPC1768, https://www.sparkfun.com/products/9564
 * Distance Sensor - HC-SR04, https://www.sparkfun.com/products/15569
