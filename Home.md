@@ -14,7 +14,7 @@ Demonstration (5min): (demo video link goes here!)
 
 ### Table of Contents  
 1. [Project Overview](#header)  
-2. [Parts List](##header)   
+2. [Parts List](#header)   
 <a name="header"/>
 
 
