@@ -52,7 +52,7 @@ This is a schematic of our project
 
 
 | Battery 1     |     Battery 2 | Mbed          |     Bluetooth |
-| ------------- | ------------- | Mbed          |     Bluetooth |
+| ------------- | ------------- | -------------  |     ------------- |
 | +             | +             | Mbed          |     Bluetooth |
 | --            | ---           | Mbed          |     Bluetooth |
 
