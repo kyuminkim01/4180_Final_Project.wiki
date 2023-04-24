@@ -51,10 +51,10 @@ This is a schematic of our project
 ![unnamed](https://user-images.githubusercontent.com/113227334/234116802-96ebb0b3-f97a-4aeb-9828-0cb5992712ca.png)
 
 
-| Mbed          |     Bluetooth |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Battery 1     |     Battery 2 | Mbed          |     Bluetooth |
+| ------------- | ------------- | Mbed          |     Bluetooth |
+| +             | +             | Mbed          |     Bluetooth |
+| --            | ---           | Mbed          |     Bluetooth |
 
 
 
