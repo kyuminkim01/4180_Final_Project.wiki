@@ -75,7 +75,8 @@ This is a instruction table for connecting Mbed, Bluetooth, Hbridge, motors, cla
 |               |               |        p24    |               |               |               |               | In +              |               |
 |               |               |               |               |               |               |               |   OUT+            | speaker +     |
 |               |               |               |               |               |               |               |   OUT-            | speaker -     |
-table 1) Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class D amp and speaker
+
+table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class D amp and speaker
 
 
 
