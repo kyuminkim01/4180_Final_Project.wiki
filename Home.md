@@ -52,7 +52,6 @@ This is a schematic of our project
 
 
 
-This is a instruction table for connecting Mbed, Bluetooth, Hbridge, motors, class d amp and speaker
 | Battery 2     |     Battery 1 | Mbed          |     Bluetooth |    HBridge    |    Motor1     |   Motor2      | Class D Amp       |  Speaker      | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |-------------  |-------------  |-------------      |-------------  |
 |               | +             | VIN           |VIN (3.3-16V)  |               |               |               |       Power+      |               |
@@ -80,7 +79,7 @@ table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class
 
 
 
-This is a table for the connection of mbed, sonar sensor, RGB led and uLCD
+
 |     Battery 1 | Mbed          |  Sonar Sensor |    RGB Led    |    uLCD       |   
 | ------------- | ------------- | ------------- | ------------- |-------------  |
 | +             | VIN           |      VCC      |               |      +5V      | 
