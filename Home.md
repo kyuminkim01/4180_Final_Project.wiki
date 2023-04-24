@@ -14,7 +14,7 @@ Demonstration (5min): (demo video link goes here!)
 
 ### Table of Contents  
 1. [Project Overview](https://github.com/kyuminkim01/4180_Final_Project/wiki#project-overview)  
-2. [Parts List](#[header](https://github.com/kyuminkim01/4180_Final_Project/wiki#parts-list))   
+2. [Parts List](https://github.com/kyuminkim01/4180_Final_Project/wiki#parts-list)
 
 
 
