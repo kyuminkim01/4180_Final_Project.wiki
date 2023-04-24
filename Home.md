@@ -51,11 +51,26 @@ This is a schematic of our project
 ![unnamed](https://user-images.githubusercontent.com/113227334/234116802-96ebb0b3-f97a-4aeb-9828-0cb5992712ca.png)
 
 
-| Battery 1     |     Battery 2 | Mbed          |     Bluetooth |
-| ------------- | ------------- | ------------- | ------------- |
-|               | +             | VIN           |               |
-| GND           | GND           |     GND       |     Bluetooth |
-| +             |               |               |               |
+| Battery 1     |     Battery 2 | Mbed          |     Bluetooth |    HBridge    |    Motor1     |   Motor2      |    
+| ------------- | ------------- | ------------- | ------------- | ------------- |-------------  |-------------  |
+|               | +             | VIN           |VIN (3.3-16V)  |               |               |               |
+|               |               | VOUT          |               |     VCC,STBY  |               |               |
+| GND           | GND           |     GND       |     GND       |       GND     |               |               |
+|               |               |     p28       |     RXI       |               |               |               |
+|               |               |     p27       |     TXO       |               |               |               |
+|               |               |     GND       |     CTO       |               |               |               |
+|     +         |               |               |               |       VMOT    |               |               |
+|               |               |      p23      |               |        PWMA   |               |               |
+|               |               |      p6       |               |        AIN1   |               |               |
+|               |               |      p5       |               |        AIN2   |               |               |
+|               |               |      p22      |               |        PWMB   |               |               |
+|               |               |      p12      |               |        BIN1   |               |               |
+|               |               |      p11      |               |        BIN2   |               |               |
+|               |               |               |               |       AOUT1   |       +       |               |
+|               |               |               |               |       AOUT2   |        -      |               |
+|               |               |               |               |       BOUT1   |               |      +        |
+|               |               |               |               |       BOUT2   |               |       -       |
+
 
 
 
