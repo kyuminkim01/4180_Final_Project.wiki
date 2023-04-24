@@ -14,16 +14,8 @@ Demonstration (5min): (demo video link goes here!)
 
 ### Table of Contents  
 1. [Project Overview](https://github.com/kyuminkim01/4180_Final_Project/wiki#project-overview)  
-2. [Parts List](#header)   
-<a name="header"/>
+2. [Parts List](#[header](https://github.com/kyuminkim01/4180_Final_Project/wiki#parts-list))   
 
-
-Table of Content
-1. Project Overview
-2. Parts List
-3. Schematic and Connection
-4. Software Source Code
-5. Conclusion and Future plans
 
 
 ***
