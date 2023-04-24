@@ -12,4 +12,17 @@ Demonstration (5min): (demo video link goes here!)
 
 ***
 Table of Content
-1. 
+1. Project Overview
+2. Parts List
+3. Schematic and Connection
+4. Software Source Code
+5. Conclusion and Future plans
+
+
+***
+
+Project Overview
+
+This is a picture of our robot
+![Robot](https://user-images.githubusercontent.com/113227334/234109507-9f8b1897-de77-4165-ad78-6fca4d7d8666.jpg)
+
