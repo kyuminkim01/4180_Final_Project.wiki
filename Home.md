@@ -121,8 +121,7 @@ Table 2. Circuitry for the connection of Mbed, sonar sensor, RGB Led, and uLCD
 ### Source Code
 
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler. Make sure to included all the libraries.
-`
-#include "mbed.h"
+`#include "mbed.h"
 #include "rtos.h"
 #include "SDFileSystem.h"
 #include "Motor.h"
