@@ -15,6 +15,8 @@ Demonstration : https://youtu.be/-xvhX-ossBY
 ### Table of Contents  
 1. [Project Overview](https://github.com/kyuminkim01/4180_Final_Project/wiki#project-overview)  
 2. [Parts List](https://github.com/kyuminkim01/4180_Final_Project/wiki#parts-list)
+3. [Schematic and Circuitry](https://github.com/kyuminkim01/4180_Final_Project/wiki#schematic-and-circuitry)
+
 
 
 
