@@ -17,6 +17,7 @@ Demonstration : https://youtu.be/-xvhX-ossBY
 2. [Parts List](https://github.com/kyuminkim01/4180_Final_Project/wiki#parts-list)
 3. [Schematic and Circuitry](https://github.com/kyuminkim01/4180_Final_Project/wiki#schematic-and-circuitry)
 4. [Source Code](https://github.com/kyuminkim01/4180_Final_Project/wiki#source-code)
+5. [Future Direction](https://github.com/kyuminkim01/4180_Final_Project/wiki#future-direction)
 
 
 
