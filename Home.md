@@ -4,9 +4,9 @@ Team Members: Kyumin Kim and Yifan Wang
 
 Georgia Institute of Technology
 
-Watch our video presentation and demo:
+Watch our demo video:
 
-Demonstration (5min): (demo video link goes here!)
+Demonstration : https://youtu.be/-xvhX-ossBY
 
 
 
@@ -22,7 +22,11 @@ Demonstration (5min): (demo video link goes here!)
 
 ### Project Overview
 
-This is a picture of our robot
+<img width="777" alt="image" src="https://user-images.githubusercontent.com/122822330/234151412-47ec72e2-5fe6-406b-885e-9d3181978a53.png">
+
+Th user will use the control pad on the "BluefruitConnect" mobile app to control the speed and directions of the robot movement. Button 1-4 set the speed level to 0.0 , 0.3 , 0.6 , 0.9 m/s respectively. "Forward arrow" will set the movement to forward direction and "reverse arrow" will set the movement to reverse direction. "Left arrow" will set the robot to turn left and "Right arrow" will set the robot to turn right.
+
+This is a picture of our robot.
 ![Robot](https://user-images.githubusercontent.com/113227334/234109507-9f8b1897-de77-4165-ad78-6fca4d7d8666.jpg)
 
 This is the robot block diagram.
@@ -81,7 +85,7 @@ This is a schematic of our project
 |               |               |               |               |               |               |               |   OUT+            | speaker +     |
 |               |               |               |               |               |               |               |   OUT-            | speaker -     |
 
-table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class D amp and speaker
+Table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class D amp and speaker
 
 &nbsp;
 &nbsp;
@@ -102,16 +106,24 @@ table 1. Circuitry for the connection of Mbed, bluetooth, hbridge, motors, class
 |               |      p10      |               |               |     Rx        |   
 |               |      p8       |               |               |     Res       | 
  
-table 2. Circuitry for the connection of Mbed, sonar sensor, RGB Led, and uLCD
+Table 2. Circuitry for the connection of Mbed, sonar sensor, RGB Led, and uLCD
 
-
+(Note: Use of external 5v power is REQUIRED, because we need enough current to drive servos and the LED array. Connect everything to a common ground.)
 
 
 
 ***
 
 ### Source Code
- 
+
+All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler. Make sure to included all the libraries.
+
+### Future Direction
+
+* Robot response can be slow occasionally. We will improve the wireless connection and optimize responding time.
+* Distance sensor might give wrong reading if the speed changes rapidly. We will modify the mbed codes, so the speed changing process is smoother. 
+* The robot is not moving in a straight line when in reverse movement. We will do more mechanical examination and testing to fix the issue.
+
 
 
 
